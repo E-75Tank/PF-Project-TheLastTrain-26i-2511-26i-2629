@@ -1,8 +1,16 @@
+<<<<<<< HEAD
 
 #include "util.h"
 #include<iostream>
 using namespace std;
 
+=======
+#include "util.h"
+#include<iostream>
+using namespace std;
+
+// Primitive helper utilities, clamping, and screen control
+>>>>>>> c2e04de7f7209a3a8231147bdad28b1d65e8b556
 static bool space_char(char a)
 {
     return a==' ' || a=='\t' || a=='\r' || a=='\n';
