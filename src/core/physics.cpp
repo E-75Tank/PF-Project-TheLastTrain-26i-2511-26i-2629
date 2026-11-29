@@ -32,31 +32,44 @@ bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,
     //if the floor where he stand and the floor where he wnt to go is same then
     if(fromF==toF)//but he want to go to the next room
     {
-        int roomDiff;
-    }
-    int left;//left is simply the smaller room number of the two rooms
-    if(fromR<toR)
-    {
-        left=fromR;
-    }
-    else
-    {
-        left=toR;
+        int roomDiff;//roomDiff is the distance between the two rooms
+        if(fromR>toR)
+        {
+            roomDiff=fromR-toR;
+        }
+        else
+        {
+            roomDiff=toR-fromR;
+        }
+        if(roomDiff!=1)//only the room right next to him can be reached on the same floor
+        {
+            return false;
+        }
+        int left;//left is simply the smaller room number of the two rooms
+        if(fromR<toR)
+        {
+            left=fromR;
+        }
+        else
+        {
+            left=toR;
+        }
+
+        char a=horizontalConn[fromF-1][left-1];//the row of horizontalConn is the floor, not the room
+        outConnType=a;
+
+        //comparing the a with the connection types such as D W etc
+        if(a==CONN_DOOR || a==CONN_WINDOW || a==CONN_LOCKED_DOOR)
+        {
+             return true;//there is a connection.
+        }
+        else
+        {
+            return false; //there is no connection.
+        }
     }
 
-    char a=horizontalConn[fromR-1][left-1];
-    outConnType=a;
-
-    //comparing the a with the connection types such as D W etc
-    if(a==CONN_DOOR || a==CONN_WINDOW || a==CONN_LOCKED_DOOR)
-    {
-         return true;//there is a connection.
-    }
-    else
-    {
-        return false; //there is no connection.
-    }
-
+    //the floors are different here, so only stairs and lifts can connect the rooms
 
     //Staircases S1 (F1-R1<->F2-R1),S2 (F2-R1<->F3-R1),S3 (F4-R1<->F5-R1) but there is no staircase for f3 to f4
     if(fromR==1 && toR==1)
