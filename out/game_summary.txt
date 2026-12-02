@@ -1,0 +1,27 @@
+THE LAST TRAIN - GAME SUMMARY
+=============================
+Result           : VICTORY
+Reason           : Train prepared and boarded
+Final score      : 520 / 520
+Remaining energy : 8
+Remaining time   : 53
+
+Objective checklist:
+  [x] Master Key collected
+  [x] Clue digit 4 found
+  [x] Clue digit 2 found
+  [x] Clue digit 7 found
+  [x] Cabinet unlocked (code 427)
+  [x] Train Key acquired
+  [x] Fuse collected
+  [x] Fuse installed at Control Panel
+  [x] Lift Pass collected
+  [x] Lift 2 operational
+  [x] Passenger rescued
+  [x] Cat Carrier collected
+  [x] Cat secured
+  [x] Train prepared
+  [x] Train boarded - mission won
+
+Session audit:
+  Objectives done  : 15 / 15
